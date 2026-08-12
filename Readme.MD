@@ -2,7 +2,7 @@
 
 A machine learning web app that classifies text messages as **Spam** or **Not Spam**, built with Naive Bayes and deployed with Streamlit.
 
-🔗 **Live app:** [add your Streamlit Cloud link here once deployed]
+🔗 **Live app:** https://spamclassifier-csuscbkkmkduw2meewhxoj.streamlit.app/
 
 ---
 
