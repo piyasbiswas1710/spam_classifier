@@ -63,7 +63,7 @@ MultinomialNB had marginally higher precision, but BernoulliNB caught noticeably
 ## Run Locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/piyasbiswas1710/spam_classifier
 cd sms-spam-classifier
 pip install -r requirements.txt
 streamlit run app.py
